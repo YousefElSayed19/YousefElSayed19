@@ -12,9 +12,7 @@
 
 ### 🛡️ About Me
 
-- Penetration Tester focused on identifying and exploiting security vulnerabilities.
-- Hands-on experience in security testing and CTF challenge development.
-- Interested in offensive security research and practical exploitation.
+Penetration Tester interested in Offensive Security, Vulnerability Assessment, and practical exploitation. Experienced in security testing and CTF challenge development, with a strong interest in Red Teaming and Security Research.
 
 ### 💼 Experience
 
@@ -23,20 +21,22 @@
 
 ### 🔍 Security Expertise
 
-- **Web:** OWASP Top 10, Authentication, Authorization, Business Logic
-- **API:** REST, GraphQL, gRPC
-- **Mobile:** Android Security, Frida Instrumentation
-- **Network:** Network Penetration Testing
-- **Active Directory:** Kerberos, BloodHound
-- **Cloud:** AWS IAM, S3, EC2
-- **AI:** LLM Security, Prompt Injection
-- **Reverse Engineering:** Ghidra, JADX
+| Domain | Areas |
+|---|---|
+| 🌐 Web Security | OWASP Top 10 · Authentication · Authorization · Business Logic |
+| 🔌 API Security | REST · GraphQL · gRPC |
+| 📱 Mobile Security | Android · Frida Instrumentation |
+| 🌐 Network Security | Network Penetration Testing |
+| 🏢 Active Directory | Kerberos · BloodHound |
+| ☁️ Cloud Security | AWS IAM · S3 · EC2 |
+| 🤖 AI Security | LLM Security · Prompt Injection |
+| ⚙️ Reverse Engineering | Ghidra · JADX |
 
-### 🧪 CTF Development
+### 🧪 CTF & Challenge Development
 
 - Developed challenges across Web, API, Mobile, and Reverse Engineering.
 - Built a hard-rated API challenge combining REST, GraphQL, and gRPC.
-- Worked on multi-stage exploitation and realistic vulnerability scenarios.
+- Experience with multi-stage exploitation, authentication flaws, and business logic vulnerabilities.
 
 ### 🧰 Tools & Technologies
 
@@ -69,4 +69,15 @@
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
   <img src="https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white"/>
   <img src="https://img.shields.io/badge/Assembly-525252?style=for-the-badge"/>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=yousefelsayed19&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yousefelsayed19&theme=tokyonight&hide_border=true" height="165"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yousefelsayed19&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
 </p>
