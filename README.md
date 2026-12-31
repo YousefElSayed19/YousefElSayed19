@@ -34,40 +34,20 @@ Penetration Tester interested in Offensive Security, Vulnerability Assessment, a
 
 ### 🧪 CTF & Challenge Development
 
-- Developed challenges across Web, API, Mobile, and Reverse Engineering.
-- Built a hard-rated API challenge combining REST, GraphQL, and gRPC.
-- Experience with multi-stage exploitation, authentication flaws, and business logic vulnerabilities.
+Designed and developed **4 hands-on CTF challenges** across different security domains:
 
-### 🧰 Tools & Technologies
+- 🌐 **Web Security — Expert:** .NET Framework dashboard featuring SSRF vulnerabilities.
+- 📱 **Mobile Security — Hard:** Android banking app with business logic flaws and security bypass scenarios.
+- ⚙️ **Reverse Engineering — Medium:** Game-based challenge involving application analysis and reverse engineering.
+- 🔌 **API Security — Hard:** Multi-architecture challenge covering REST, GraphQL, and gRPC.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Nmap-004170?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQLmap-000000?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Nuclei-4B8BBE?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/FFUF-000000?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NetExec-333333?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Impacket-333333?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/BloodHound-CC0000?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Frida-FD4B2F?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Ghidra-red?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/JADX-blue?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/MobSF-4B0082?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Hashcat-000000?style=for-the-badge"/>
-</p>
-
-### 💻 Programming Languages
+---
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Assembly-525252?style=for-the-badge"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=yousefelsayed19&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yousefelsayed19&theme=tokyonight&hide_border=true" height="165"/>
 </p>
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yousefelsayed19&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
+</p>
