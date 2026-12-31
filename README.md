@@ -16,15 +16,13 @@ Penetration Tester interested in Offensive Security, Vulnerability Assessment, a
 
 ### 💼 Experience
 
-- **Penetration Testing Intern** — ZeroSploit (in collaboration with ITI)
-- **Penetration Testing Intern** — Duckurity
+**Penetration Testing Intern** — ZeroSploit (in collaboration with ITI) · Duckurity
 
 ### 🔍 Security Expertise
 
 | Domain | Areas |
 |---|---|
-| 🌐 Web Security | OWASP Top 10 · Authentication · Authorization · Business Logic |
-| 🔌 API Security | REST · GraphQL · gRPC |
+| 🌐 Web & API Security | OWASP Top 10 · REST · GraphQL · gRPC · Authentication · Authorization · Business Logic · SSRF |
 | 📱 Mobile Security | Android · Frida Instrumentation |
 | 🌐 Network Security | Network Penetration Testing |
 | 🏢 Active Directory | Kerberos · BloodHound |
@@ -34,9 +32,9 @@ Penetration Tester interested in Offensive Security, Vulnerability Assessment, a
 
 ### 🧪 CTF & Challenge Development
 
-Designed and developed **4 hands-on CTF challenges** across different security domains:
+Designed and developed **3 hands-on CTF challenges** across different security domains:
 
-- 🌐 **Web Security — Expert:** .NET Framework dashboard featuring SSRF vulnerabilities.
-- 📱 **Mobile Security — Hard:** Android banking app with business logic flaws and security bypass scenarios.
+- 🌐 **Web & API Security — Expert / Hard:** .NET Framework dashboard featuring SSRF vulnerabilities and a multi-architecture API challenge covering REST, GraphQL, and gRPC.
+- 📱 **Mobile Security — Hard:** Android banking app featuring business logic flaws and security bypass scenarios.
 - ⚙️ **Reverse Engineering — Medium:** Game-based challenge involving application analysis and reverse engineering.
-- 🔌 **API Security — Hard:** Multi-architecture challenge covering REST, GraphQL, and gRPC.
+=
