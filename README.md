@@ -37,4 +37,4 @@ Designed and developed **3 hands-on CTF challenges** across different security d
 - 🌐 **Web & API Security — Expert / Hard:** .NET Framework dashboard featuring SSRF vulnerabilities and a multi-architecture API challenge covering REST, GraphQL, and gRPC.
 - 📱 **Mobile Security — Hard:** Android banking app featuring business logic flaws and security bypass scenarios.
 - ⚙️ **Reverse Engineering — Medium:** Game-based challenge involving application analysis and reverse engineering.
-=
+
